@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.app {
+  width: 100%;
+  padding: 40px;
+  text-align: center;
+}
+
+.app h1 {
+  text-align: center;
+  color: #222;
+}
+
+.app .subtitle {
+  text-align: center;
+  color: #666;
+}
+
+.users-section,
+.duplicates-section {
+  text-align: left;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h3 {
+  margin: 0 0 15px;
+  font-size: 16px;
+  color: #555;
+}
+
+.stat-card p {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.users-section {
+  margin-top: 40px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.users-section h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f8f9fa;
+}
+
+.delete-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.users-section {
+  text-align: left;
+}
+
+.duplicates-section {
+  text-align: left;
+}
+/* Center section headings */
+.users-section h2,
+.duplicates-section h2 {
+  text-align: center;
+}
+
+/* Center table headings */
+.users-section th,
+.duplicates-section th {
+  text-align: center;
+}
+
+/* Center "No duplicate records found" */
+.no-duplicates {
+  text-align: center;
+}
+
+.add-user-section {
+  background: white;
+  padding: 25px;
+  margin: 30px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.add-user-section h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.add-user-section form {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.add-user-section input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.add-user-section button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.success-message {
+  text-align: center;
+}
+
+.error-message {
+  text-align: center;
+}
